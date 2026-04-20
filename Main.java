@@ -1,18 +1,17 @@
-import test.Produk;
+import test.Elektronik;
+import test.Makanan;
 
-public class Main { 
+public class Main{
     public static void main(String[] args) {
-        Produk p = new Produk ( "indomie goreng", 5000, 100);
-         
-        System.out.println(p.getHarga());
-        System.out.println(p.getNama());
-        System.out.println(p.getStok());
-        p.setHarga(10000.0);
-        p.setStok(150);
-        System.out.println(p.getHarga());
-        System.out.println(p.getNama());
-        System.out.println(p.getStok());
+        Elektronik e = new Elektronik("mesin cuci", 100000.0, 1 ,1);
+
+        e.setGaransi(12);
+        e.tampilData();
+
+
+        Makanan c = new Makanan("kebab", 1000000.0, 2 ,3);
+
+        c.setExpired(2025);
+        c.tampilData();
     }
 }
-
-//82e9bd

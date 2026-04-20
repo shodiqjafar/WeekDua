@@ -32,10 +32,19 @@ public class Produk {
         this.stok = stok;
         
     }
-    // public void tampilkaninfo(){
-    //     System.out.println("produk" + nama);
-    //     System.out.println("harga" + harga);
-    //     System.out.println("stok" + stok);
-    //     System.out.println("-------------------------");
-    // }
+
+    public void kurangStok(int jumlah){
+        if(jumlah > stok ){
+            System.out.println("melebihi stok ");
+        } else{
+            stok = stok -jumlah;
+        }
+        
+    }
+    public void tampilkanInfo(){
+        System.out.println("produk" + nama);
+        System.out.println("harga" + harga);
+        System.out.println("stok" + stok);
+        System.out.println("-------------------------");
+    }
 }
