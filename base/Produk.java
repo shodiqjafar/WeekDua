@@ -1,12 +1,12 @@
-package Base
+package base
 
-public class produk {
+public class Produk {
     private String nama;
     String kategori;
-    protection double harga;
+    protected  double harga;
     public int stok;
 
-    public produk(String nama, double harga, int stok, String kategori){
+    public Produk(String nama, double harga, int stok, String kategori){
         this.nama  = nama;
         this.harga  = harga;
         this.stok = stok;
@@ -14,10 +14,10 @@ public class produk {
     }
 
     public void tampilkaninfo(){
-        System.ouy.println("produk" + nama)
-        System.ouy.println("kategori" + kategori)
-        System.ouy.println("harga" + harga)
-        System.ouy.println("stok" + stok)
-        System.ouy.println("-------------------------")
+        System.out.println("produk" + nama);
+        System.out.println("kategori" + kategori);
+        System.out.println("harga" + harga);
+        System.out.println("stok" + stok);
+        System.out.println("-------------------------");
     }
 }

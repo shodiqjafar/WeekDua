@@ -1,8 +1,8 @@
 package toko;
 
-import Base.produk;
+import base.Produk;
 
-class Pemasukan extends produk {
+class Pemasukan extends Produk {
     private double totalpemasukan;
 
     public Pemasukan(String nama, double harga, int stok, String kategori ){
