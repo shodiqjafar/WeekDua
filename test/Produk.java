@@ -1,5 +1,7 @@
 package test;
 
+import java.net.Socket;
+
 
 public class Produk {
     private String nama;
@@ -33,14 +35,21 @@ public class Produk {
         
     }
 
-    public void kurangStok(int jumlah){
-        if(jumlah > stok ){
-            System.out.println("melebihi stok ");
-        } else{
-            stok = stok -jumlah;
-        }
-        
+    public double hitungTotalHarga(int jumlah){
+        return harga * jumlah;
     }
+    public void beli(int jumlahbeli){
+        if (jumlahbeli <= 0){
+            System.out.println("jumlah beli harus lebih dari 0!");
+            return;
+        }
+        if (jumlahbeli > stok){
+            System.out.println("stock " + nama + "tidak cukup! tersisa:  " + stok);
+            return;
+        }
+        stok -= jumlahbeli;
+    }
+
     public void tampilkanInfo(){
         System.out.println("produk" + nama);
         System.out.println("harga" + harga);
